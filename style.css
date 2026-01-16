@@ -1,0 +1,104 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    font-size: 20px;
+    width: 100%;
+    background-color: #f2f2f2 ;
+}
+a{
+    text-decoration: none;
+    color: black;
+    opacity: 0.8;
+    cursor: pointer;
+}
+button{
+    cursor: pointer;
+}
+:root{
+    --primary-color: #37434d;
+    --secondary-color: #06A8FF;
+    --tertiary-color:#E7F6FF;
+    --background-coloring:#7b818a;            
+}
+header{
+    height: 9vh;
+    padding: 0.5rem 0;
+    display: flex;
+    margin: 0 auto;
+    align-items: center;
+    justify-content: space-around;
+    background-color: #ffffff;
+}
+.logo a{
+    font-size: 200%;
+    font-weight: 600;
+    color: var(--primary-color);
+}
+.nav-btn{
+    list-style: none;
+    display: inline-block;
+    margin-left: 1rem;
+    text-transform: capitalize;
+}
+.nav-btn a{
+    transition: background-color 0.2s ease, color 0.2s ease;
+    color: var(--primary-color);
+    display: inline-block;
+    padding: 0 0.5rem;
+    font-weight: 500;
+}
+.nav-btn a:hover,
+.nav-btn a:active{
+    background-color: var(--primary-color);
+    color: #ffffff;
+    padding: 0 0.5rem;
+    border-radius: 05rem;
+}
+.username{
+    background-color: var(--tertiary-color);
+    padding: 1rem;
+    border-radius: 1rem;
+    color: var(--secondary-color);
+}
+.section-hero{
+    display: grid;
+    height: 91vh;
+    grid-template-columns: 1fr 0.5fr;
+    align-items: center;
+    /* justify-content: space-evenly; */
+    width: 80%;
+    margin: 0 auto;
+}
+.hero-details{
+   padding: 0 6rem;
+   font-size: 230%;
+}
+.hero-details h2:nth-child(1){
+    color: var(--primary-color);
+}
+.hero-details h2:nth-child(2){
+    color: var(--secondary-color);
+}
+.hero-details p{
+    font-size: 70%;
+    color: var(--background-coloring);
+    margin-top: 1rem;
+}
+.hero-image{
+    text-align: center;
+}
+.hero-image img{
+    height: 50vh;
+}
+.booking-btn{
+    padding: 3rem 4rem;
+    margin-top: 2rem;
+    font-size: 80%;
+    border-radius: 2rem;
+    background-image:linear-gradient(to right,#0097fc,var(--secondary-color)) ;
+    border: 1px solid var(--secondary-color);
+    color: #ffffff;
+}
